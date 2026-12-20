@@ -6,10 +6,9 @@ app.listen(port, () => {
 });
 
 /**
- * 1. git init
-  2. git add .
-  3. git commit -m "Initial commit"
-  4. git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
-  5. git branch -M main
-  6. git push -u origin main
+ * Challenge:
+1. Install prettier as a dev dependency
+2. Set up a prettier config file and add custom rules
+3. Create prettier commands in package.json
+4. Add the formatter check to the YAML file
  */
