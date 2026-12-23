@@ -7,13 +7,14 @@ export default defineConfig([
     files: ['**/*.{js,mjs,cjs}'],
     plugins: { js },
     extends: ['js/recommended'],
-    languageOptions: { globals: globals.node },
+    rules: { 'prefer-const': 'error' },
   },
   {
-    files: ['**/*.js'],
-    languageOptions: { sourceType: 'commonjs' },
-    rules: {
-      'no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
-    },
+    files: ['src/**/*.js', 'drizzle.config.js'],
+    languageOptions: { globals: globals.node, sourceType: 'commonjs' },
+  },
+  {
+    files: ['public/**/*.js'],
+    languageOptions: { globals: globals.browser },
   },
 ]);
