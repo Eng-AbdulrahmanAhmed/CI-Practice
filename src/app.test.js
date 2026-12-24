@@ -1,4 +1,4 @@
-require('dotenv/config');
+require('dotenv').config({ path: '.env.local' });
 const { afterAll, describe, expect, it } = require('@jest/globals');
 const request = require('supertest');
 const app = require('./app.js');

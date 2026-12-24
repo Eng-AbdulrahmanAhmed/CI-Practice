@@ -1,3 +1,4 @@
+require('dotenv').config({ path: '.env.local' });
 const { defineConfig } = require('drizzle-kit');
 
 module.exports = defineConfig({
