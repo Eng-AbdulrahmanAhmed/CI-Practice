@@ -1,4 +1,4 @@
-require('dotenv/config');
+require('dotenv').config({ path: '.env.local' });
 const { join } = require('node:path');
 const { closeDb, getDb, isBrowserSandbox } = require('./index.js');
 
