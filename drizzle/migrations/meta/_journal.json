@@ -8,6 +8,13 @@
       "when": 1798060115024,
       "tag": "0000_heavy_gambit",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798187114033,
+      "tag": "0001_common_shadowcat",
+      "breakpoints": true
     }
   ]
 }
