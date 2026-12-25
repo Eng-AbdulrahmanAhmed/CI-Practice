@@ -1,6 +1,7 @@
 require('dotenv').config({ path: '.env.local' });
 const app = require('./app.js');
 
+// small edit to push to github to test the deployment process
 const port = 3000;
 app.listen(port, '0.0.0.0', (err) => {
   if (err) {
